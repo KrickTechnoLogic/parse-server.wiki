@@ -115,6 +115,7 @@ The parameters are as follows:
 * `push`: An object containing push configuration. See [Push](/ParsePlatform/parse-server/wiki/Push)
 * `filesAdapter`: An object that implements the [FilesAdapter](/ParsePlatform/parse-server/blob/master/src/Adapters/Files/FilesAdapter.js) interface. For example, [the S3 files adapter](/ParsePlatform/parse-server/wiki/Configuring-File-Adapters)
 * `oauth`: Configure support for [3rd party authentication](/ParsePlatform/parse-server/wiki/OAuth).
+* `allowClientClassCreation`: Set to false to prevent clients creating new classes (option - default is true)
 
 The Parse Server object was built to be passed directly into `app.use`, which will mount the Parse API at a specified path in your Express app:
 
